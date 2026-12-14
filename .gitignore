@@ -1,0 +1,5 @@
+node_modules/
+dist/
+assets/img/orig/
+.DS_Store
+Thumbs.db
